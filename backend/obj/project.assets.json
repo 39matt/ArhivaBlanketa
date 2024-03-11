@@ -1230,24 +1230,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Mihajlo\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\matij\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Mihajlo\\Documents\\FAX\\3. godina\\Softversko\\ArhivaBlanketa\\backend\\backend.csproj",
+      "projectUniqueName": "C:\\Users\\matij\\OneDrive - Faculty of Electronic Engineering\\Sve\\Faks\\VI semestar\\Softversko Inzenjerstvo\\ArhivaBlanketa\\backend\\backend.csproj",
       "projectName": "backend",
-      "projectPath": "C:\\Users\\Mihajlo\\Documents\\FAX\\3. godina\\Softversko\\ArhivaBlanketa\\backend\\backend.csproj",
-      "packagesPath": "C:\\Users\\Mihajlo\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Mihajlo\\Documents\\FAX\\3. godina\\Softversko\\ArhivaBlanketa\\backend\\obj\\",
+      "projectPath": "C:\\Users\\matij\\OneDrive - Faculty of Electronic Engineering\\Sve\\Faks\\VI semestar\\Softversko Inzenjerstvo\\ArhivaBlanketa\\backend\\backend.csproj",
+      "packagesPath": "C:\\Users\\matij\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\matij\\OneDrive - Faculty of Electronic Engineering\\Sve\\Faks\\VI semestar\\Softversko Inzenjerstvo\\ArhivaBlanketa\\backend\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\Mihajlo\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\matij\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
